@@ -1,5 +1,5 @@
 ##MIPS PWM Motor Controller
-##computer architecure
+##computer architecture
 ##robotics engineering
 ## 1. Introduction
 
