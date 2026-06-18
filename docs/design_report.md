@@ -1,5 +1,6 @@
-# Design Report: MIPS PWM Motor Controller
-
+##MIPS PWM Motor Controller
+computer architecure
+robotics engineering
 ## 1. Introduction
 
 This project combines a 5-stage pipelined MIPS processor, memory-mapped I/O
