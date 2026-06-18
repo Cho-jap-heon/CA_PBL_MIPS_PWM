@@ -1,3 +1,5 @@
+Computer architecture 
+pbl assignment
 # MIPS PWM Motor Controller
 
 A 5-stage pipelined MIPS processor that reads an 8-bit switch value through
