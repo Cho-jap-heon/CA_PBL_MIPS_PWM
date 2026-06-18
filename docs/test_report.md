@@ -1,5 +1,5 @@
 # Test Report: MIPS PWM Motor Controller
-
+Robotics engineering 
 ## 1. Motor Profile Verification
 
 The implementation uses **Option B: switch-controlled duty**. The testbench
