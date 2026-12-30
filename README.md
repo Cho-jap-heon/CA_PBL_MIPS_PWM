@@ -1,6 +1,6 @@
-Computer architecture 
-pbl assignment
 # MIPS PWM Motor Controller
+
+Computer Architecture project (PBL).
 
 A 5-stage pipelined MIPS processor that reads an 8-bit switch value through
 memory-mapped I/O and converts it into a PWM motor-control signal.
